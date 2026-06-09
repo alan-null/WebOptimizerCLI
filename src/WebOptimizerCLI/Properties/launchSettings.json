@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "bundle-css": {
+      "commandName": "Project",
+      "commandLineArgs": "bundle css --sources css/**/*.css --output css/test.min.css",
+      "workingDirectory": "C:\\repo\\Cebulify\\src\\Cebulify.Wasm\\wwwroot"
+    }
+  }
+}
